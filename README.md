@@ -5,7 +5,7 @@
 
 <div align="center"><img src="https://img.shields.io/badge/She / Her ou Bow / Bun-E1649A?style=for-the-badge"alt="custom badge"/> </div>
 
-<div></div><table><tr><td> $${\color{#831745}-14‎ ‎dni  .‎ hearts}$$ </td></tr></table></div>
+<div></div><table><tr><td> $${\color{#831745}-14‎ ‎dni  .‎ dnc}$$ </td></tr></table></div>
 <div align="center"><img src="https://komarev.com/ghpvc/?username=your-qt-space&color=FF86BA&style=plastic" alt="VisitorCount"/></div>
 
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
