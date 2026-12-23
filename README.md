@@ -4,3 +4,4 @@
 </p>
 
 <div></div><table><tr><td> $${\color{#831745}wink wink nudge nudge}$$ </td></tr></table></div>
+<img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
