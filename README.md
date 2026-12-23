@@ -1,1 +1,1 @@
-<img src="https://readme-typing-svg.demolab.com/?lines=ok+ca+part;seule+au+bar;que+voulez+vous+boire;cocktail+saveur+desespoir&font=Allura&center=true&width=370&height=37&color=DE6484&duration=3000&pause=1300"> 
+<img src="https://readme-typing-svg.demolab.com/?lines=NI+DIEU;NI+MAITRE;MAIS+STEUPLAIS+SOULEVE+MOI;&font=Allura&center=true&width=370&height=37&color=DE6484&duration=3000&pause=1300"> 
