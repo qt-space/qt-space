@@ -10,5 +10,5 @@
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
 
  <div align="center">
-<div></div><table><tr><td> <img src="https://readme-typing-svg.demolab.com/?lines=Friends+list+!;Coming+soon+<3&font=Allura&center=true&width=380&height=47&color=DA5D93&duration=2300&pause=1000">  </td></tr></table></div>
+<div></div><table><tr><td> <img src="https://readme-typing-svg.demolab.com/?lines=Friends+list+!;Coming+soon+<3&font=Allura&center=true&width=380&height=47&color=DA5D93&duration=2300&pause=1000"> hihihi </td></tr></table></div>
 </p>
