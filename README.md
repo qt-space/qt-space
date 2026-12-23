@@ -7,7 +7,7 @@
 <div></div><table><tr><td> $${\color{#FF88BB}Cutiespace  -  QT}$$ </td></tr></table></div>
 <div align="center"><img src="https://img.shields.io/badge/She / Her ou Bow / Bun-E1649A?style=for-the-badge"alt="custom badge"/> </div>
 
-<img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider2">
+<img src="https://file.garden/aeVC5Ooibikom1rn/pink_divideryes">
 
  <div align="center">
 <div></div><table><tr><td> <img src="https://readme-typing-svg.demolab.com/?lines=Friends+list+!;Coming+soon+<3&font=Allura&center=true&width=380&height=47&color=DA5D93&duration=2300&pause=1000">  <div align="center"> ❤︎ </div> </td></tr></table></div>
