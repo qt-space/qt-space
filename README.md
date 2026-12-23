@@ -1,1 +1,1 @@
-<img src="https://readme-typing-svg.demolab.com/?lines=NI+DIEU;NI+MAITRE;MAIS+STEUPLAIS+SOULEVE+MOI;&font=Allura&center=true&width=370&height=37&color=DE6484&duration=3000&pause=1300"> 
+<img src="https://readme-typing-svg.demolab.com/?lines=NI+DIEU;NI+MAITRE;MAIS+STEUPLAIS+SOULEVE+MOI;JAMAIS+A+GENOUX+DEVANT+AUCUN+ROI;AUCUN+MONARCHE+SAUF+SI+CEST+TOI&font=Allura&center=true&width=370&height=37&color=DE6484&duration=2000&pause=1300"> 
