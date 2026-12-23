@@ -5,4 +5,4 @@
 
 <div></div><table><tr><td> $${\color{#831745}-14‎ ‎dni  .‎ hearts}$$ </td></tr></table></div>
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
-<div align="center"><img src="https://komarev.com/ghpvc/?username=your-qt-space&color=1338BE&style=plastic" alt="VisitorCount"/></div>
+<div align="center"><img src="https://komarev.com/ghpvc/?username=your-qt-space&color=FF86BA&style=plastic" alt="VisitorCount"/></div>
