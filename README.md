@@ -8,3 +8,5 @@
 <div align="center"><img src="https://img.shields.io/badge/She / Her ou Bow / Bun-E1649A?style=for-the-badge"alt="custom badge"/> </div>
 
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
+
+<div></div><table><tr><td> $${\color{#FF88BB}<img src="https://readme-typing-svg.demolab.com/?lines=En+theorie+pas+d'hierarchie;Je+reste+anarchiste+...;Mais+chui+trops+archi+fan+de+toi+<3&font=Allura&center=true&width=380&height=47&color=FF86BA&duration=2300&pause=1000"> }$$ </td></tr></table></div>
