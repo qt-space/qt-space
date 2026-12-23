@@ -1,7 +1,8 @@
 <div align="center"><img src="https://komarev.com/ghpvc/?username=your-qt-space&color=FF86BA&style=plastic" alt="VisitorCount"/></div>
  <img src="https://file.garden/aeVC5Ooibikom1rn/cutiespace_graphic.gif">
  <div align="center">
-<img src="https://readme-typing-svg.demolab.com/?lines=C'est+la+faute+des+magazines+!;Des+Marie+,;des+France+,;des+Marie+-+France+!&font=Allura&center=true&width=380&height=47&color=FF86BA&duration=2300&pause=1000"> 
+<img src="https://readme-typing-svg.demolab.com/?lines=C'est+la+faute+des+magazines+!;Des+Marie+,+des+France+,+des+Marie+-+France+!&font=Allura&center=true&width=380&height=47&color=FF86BA&duration=2300&pause=1000"> 
+  
 <img src="https://readme-typing-svg.demolab.com/?lines=Les+femmes+pratiques+qui+en+ont+pas+marre+,;Des+Cosmo+'+,+Vogue+et+tout+l+'+bazar+!&font=Allura&center=true&width=380&height=47&color=FF86BA&duration=2300&pause=1000"> 
 </p>
 
