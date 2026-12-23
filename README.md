@@ -1,1 +1,1 @@
-<img src="https://readme-typing-svg.demolab.com/?lines=En+theorie+pas+d'hierarchie;je+reste+anarchiste;Mais+chui+trops+archi+fan+de+toi+♡&font=Allura&center=true&width=370&height=37&color=DE6484&duration=2000&pause=1000"> 
+<img src="https://readme-typing-svg.demolab.com/?lines=En+theorie+pas+d'hierarchie;je+reste+anarchiste;Mais+chui+trops+archi+fan+de+toi+<3&font=Allura&center=true&width=370&height=37&color=DE6484&duration=2000&pause=1000"> 
