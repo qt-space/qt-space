@@ -1,6 +1,6 @@
  <img src="https://file.garden/aeVC5Ooibikom1rn/cutiespace_graphic.gif">
  <div align="center">
-<img src="https://readme-typing-svg.demolab.com/?lines=En+theorie+pas+d'hierarchie;Je+reste+anarchiste+...;Mais+chui+trops+archi+fan+de+toi+<3&font=Allura&center=true&width=370&height=37&color=FF86BA&duration=2300&pause=1000"> 
+<img src="https://readme-typing-svg.demolab.com/?lines=En+theorie+pas+d'hierarchie;Je+reste+anarchiste+...;Mais+chui+trops+archi+fan+de+toi+<3&font=Allura&center=true&width=380&height=47&color=FF86BA&duration=2300&pause=1000"> 
 </p>
 
 <div></div><table><tr><td> bluh </td></tr></table></div>
