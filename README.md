@@ -8,4 +8,4 @@
 
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
 
-<div align="center"><img src="https://img.shields.io/badge/CUTIESPACE+ou+QT-E1649A?style=for-the-badge"alt="custom badge"/> </div>
+<div align="center"><img src="https://img.shields.io/badge/CUTIESPACE ou QT-E1649A?style=for-the-badge"alt="custom badge"/> </div>
