@@ -8,3 +8,4 @@
 
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
 
+<div align="center"><img src="https://img.shields.io/badge/heartsing-cf955b?style=for-the-badge"alt="custom badge"/> </div>
