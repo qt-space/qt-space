@@ -15,6 +15,6 @@
  <div align="center">
 <div></div><table><tr><td> <img src="https://readme-typing-svg.demolab.com/?lines=Friends+list+!;Right+here+<3&font=Pacifico&center=true&width=380&height=47&color=DA5D93&duration=2300&pause=1000">
  
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[❤︎](https://qtiespace.straw.page/friends) </div> </td></tr></table></div>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[❤︎](https://qtiespace.straw.page/friends) </div> </td></tr></table></div>
 </p>
 <img src="https://file.garden/aeVC5Ooibikom1rn/pink_divider">
